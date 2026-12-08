@@ -17,8 +17,19 @@ const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Recipe filter (by blend)
+const recipeChips = document.querySelectorAll('#recipe-filters .chip');
+const recipes = document.querySelectorAll('#recipe-grid .recipe');
+recipeChips.forEach(chip => chip.addEventListener('click', () => {
+  recipeChips.forEach(c => { c.classList.remove('is-active'); c.setAttribute('aria-selected', 'false'); });
+  chip.classList.add('is-active');
+  chip.setAttribute('aria-selected', 'true');
+  const f = chip.dataset.filter;
+  recipes.forEach(r => r.classList.toggle('is-hidden', f !== 'all' && r.dataset.blend !== f));
+}));
+
 // Spice filter
-const chips = document.querySelectorAll('.chip');
+const chips = document.querySelectorAll('#blends .chip');
 const cards = document.querySelectorAll('#spice-grid .card');
 chips.forEach(chip => chip.addEventListener('click', () => {
   chips.forEach(c => { c.classList.remove('is-active'); c.setAttribute('aria-selected', 'false'); });
@@ -35,7 +46,7 @@ chips.forEach(chip => chip.addEventListener('click', () => {
 // Links to a blend card (from "What to cook" and recipes) show all blends first,
 // so the card is never hidden by a filter
 document.querySelectorAll('a[href^="#blend-"]').forEach(a => a.addEventListener('click', () => {
-  const all = document.querySelector('.chip[data-filter="all"]');
+  const all = document.querySelector('#blends .chip[data-filter="all"]');
   if (all && !all.classList.contains('is-active')) all.click();
 }));
 

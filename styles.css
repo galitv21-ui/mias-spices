@@ -243,7 +243,24 @@ p { margin: 0 0 1em; }
 .story .signature { font: italic 400 30px var(--serif); color: var(--saffron); margin-top: 10px; }
 
 /* Recipes */
-.recipes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.recipes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+.recipe.is-hidden { display: none; }
+.recipe__meta { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-size: 13px; color: var(--ink-soft); }
+.recipe__meta .recipe__time { margin-bottom: 0; }
+.recipe__more { margin: 0 0 18px; font-size: 15px; color: var(--ink-soft); }
+.recipe__more summary {
+  cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 600; color: var(--ink); padding: 8px 14px; border-radius: 999px;
+  background: color-mix(in srgb, var(--tone) 16%, var(--card)); transition: background .2s;
+}
+.recipe__more summary::-webkit-details-marker { display: none; }
+.recipe__more summary::after { content: "+"; font-weight: 400; font-size: 18px; line-height: 1; color: var(--paprika); }
+.recipe__more[open] summary::after { content: "–"; }
+.recipe__more summary:hover { background: color-mix(in srgb, var(--tone) 30%, var(--card)); }
+.recipe__more h4 { font: 600 13px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); margin: 20px 0 8px; }
+.recipe__more ul, .recipe__more ol { margin: 0; padding-left: 20px; line-height: 1.55; }
+.recipe__more li { margin-bottom: 6px; }
+.recipe__more li::marker { color: var(--paprika); font-weight: 600; }
 .recipe {
   --tone: var(--saffron);
   background: var(--card); border-radius: var(--radius); padding: 26px; border: 1px solid var(--line);
@@ -254,7 +271,7 @@ p { margin: 0 0 1em; }
   background: var(--paper-2); color: var(--ink); padding: 5px 10px; border-radius: 999px; margin-bottom: 16px;
 }
 .recipe h3 { font-size: 22px; }
-.recipe p { color: var(--ink-soft); margin: 0 0 18px; font-size: 15.5px; }
+.recipe > p { color: var(--ink-soft); margin: 0 0 16px; font-size: 15.5px; }
 .recipe__blend { margin-top: auto; font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
 .recipe__blend::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--tone); }
 .recipe__blend::after { content: "→"; }
