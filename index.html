@@ -4,17 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mia's Spices — Handmade Mediterranean spice blends</title>
-  <meta name="description" content="Mia's Spices: handmade, small-batch Mediterranean spice blends. Shawarma, Mediterranean BBQ, Red Gold, Dukkah and Italian Seasoning.">
-  <meta property="og:title" content="Mia's Spices">
-  <meta property="og:description" content="Handmade, small-batch Mediterranean spice blends.">
+  <meta name="description" content="Mia's Spices: handmade, small-batch Mediterranean spice blends. Shawarma, Mediterranean BBQ, Red Gold, Dukkah and Italian Seasoning, $6 a pouch.">
+  <meta property="og:title" content="Mia's Spices — Handmade Mediterranean spice blends">
+  <meta property="og:description" content="Five small-batch blends, mixed by hand. $6 a pouch.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mias-spices.online/">
-  <meta property="og:image" content="https://mias-spices.online/images/logo.jpg">
+  <meta property="og:image" content="https://mias-spices.online/images/og-blends.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#F5EDE1">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/pouch-shawarma-560.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,8 +34,9 @@
       </button>
       <nav id="menu" class="nav__menu">
         <a href="#blends">Blends</a>
+        <a href="#pairing">What to cook</a>
         <a href="#story">Our story</a>
-        <a href="#kitchen">In the kitchen</a>
+        <a href="#kitchen">Recipes</a>
         <a href="https://www.whatnot.com/user/mias_spices" class="btn btn--small" target="_blank" rel="noopener">Shop</a>
       </nav>
     </div>
@@ -42,18 +47,24 @@
     <section class="hero">
       <div class="wrap hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow">Handmade · Small batch</p>
+          <p class="eyebrow">Handmade · Small batch · $6 a pouch</p>
           <h1>Mediterranean flavour, <em>blended by hand.</em></h1>
-          <p class="lede">Spice blends crafted with love and inspired by the flavours Mia grew up with. Spices sourced from around the world, mixed in small batches, made for delicious home cooking.</p>
+          <p class="lede">Five spice blends inspired by the flavours Mia grew up with. Mixed in small batches from spices sourced around the world, so one spoonful turns an ordinary dinner into something you'll want again tomorrow.</p>
           <div class="hero__cta">
-            <a href="#blends" class="btn">See the blends</a>
+            <a href="#blends" class="btn">Find your blend</a>
             <a href="https://www.whatnot.com/user/mias_spices" class="link-arrow" target="_blank" rel="noopener">Shop on Whatnot</a>
           </div>
+          <ul class="hero__proof">
+            <li><b>5.0★</b> seller rating</li>
+            <li><b>120+</b> orders sold</li>
+          </ul>
         </div>
-        <div class="hero__art">
-          <div class="hero__logo"><img src="images/logo.jpg" alt="Mia's Spices logo: hand-lettered name over a burst of turmeric with basil and red chilies" width="640" height="551"></div>
-          <img class="hero__pouch hero__pouch--1" src="images/shawarma-800.jpg" alt="" width="800" height="1000" loading="eager">
-          <img class="hero__pouch hero__pouch--2" src="images/red-gold-800.jpg" alt="" width="800" height="1000" loading="eager">
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__sun"></div>
+          <span class="hero__seed hero__seed--1"></span><span class="hero__seed hero__seed--2"></span><span class="hero__seed hero__seed--3"></span>
+          <img class="hero__pouch hero__pouch--l" src="images/pouch-mediterranean-bbq-560.webp" alt="" width="560" height="876">
+          <img class="hero__pouch hero__pouch--r" src="images/pouch-red-gold-560.webp" alt="" width="560" height="753">
+          <img class="hero__pouch hero__pouch--c" src="images/pouch-shawarma-560.webp" alt="" width="560" height="855" fetchpriority="high">
           <span class="hero__stamp">Hand<br>blended<br><b>small batch</b></span>
         </div>
       </div>
@@ -67,29 +78,31 @@
     <!-- PROMISES -->
     <section class="promises wrap" aria-label="What makes us different">
       <div class="promise">
-        <span class="promise__num">01</span>
-        <h3>Small batch &amp; handcrafted</h3>
-        <p>Every blend is mixed by hand in small batches, so each pouch is fresh and full of flavour.</p>
+        <span class="promise__icon" aria-hidden="true">✋</span>
+        <h3>Mixed by hand</h3>
+        <p>Every blend is made in small batches, so each pouch is fresh and full of flavour.</p>
       </div>
       <div class="promise">
-        <span class="promise__num">02</span>
+        <span class="promise__icon" aria-hidden="true">🌍</span>
         <h3>Spices from around the world</h3>
         <p>Good food starts with great spices. We source ours from around the world.</p>
       </div>
       <div class="promise">
-        <span class="promise__num">03</span>
-        <h3>Made for home cooking</h3>
-        <p>Simple, honest ingredients, all listed on the label. One spoon and dinner is seasoned.</p>
+        <span class="promise__icon" aria-hidden="true">🏷️</span>
+        <h3>Nothing hidden</h3>
+        <p>Simple, real ingredients, every one of them listed on the label.</p>
       </div>
     </section>
 
     <!-- BLENDS -->
     <section class="section" id="blends">
       <div class="wrap">
-        <div class="section__head">
-          <p class="eyebrow">The blends</p>
-          <h2>Five blends, all handmade</h2>
-          <p>Each one comes in a 56 g (2 oz) resealable pouch with a window, so you can see what's inside.</p>
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">The blends</p>
+            <h2>Five blends, <em>all handmade</em></h2>
+          </div>
+          <p>Each one comes in a 56&nbsp;g (2&nbsp;oz) resealable pouch with a window, so you can see what's inside. Every blend is $6.</p>
         </div>
 
         <div class="filters" role="tablist" aria-label="Filter blends">
@@ -100,58 +113,64 @@
         </div>
 
         <div class="grid" id="spice-grid">
-          <article class="card" data-tags="grill">
-            <div class="card__photo"><img src="images/shawarma-800.jpg" srcset="images/shawarma-800.jpg 800w, images/shawarma.jpg 1400w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1000px) 46vw, 360px" alt="Shawarma Spice Blend pouch from Mia's Spices" width="1400" height="1750" loading="lazy"></div>
+          <article class="card" id="blend-shawarma" data-tags="grill" style="--tone:#E7B94F; --tone-soft:#F7E6BC">
+            <div class="card__photo"><img src="images/pouch-shawarma-560.webp" srcset="images/pouch-shawarma-560.webp 560w, images/pouch-shawarma-1000.webp 1000w" sizes="(max-width: 600px) 62vw, 260px" alt="Shawarma Spice Blend pouch, with golden spice showing through the window" width="560" height="855" loading="lazy"></div>
             <div class="card__body">
-              <h3>Shawarma Spice Blend</h3>
+              <div class="card__title"><h3>Shawarma</h3><span class="heat" title="Heat: mild"><i class="on"></i><i></i><i></i>Mild</span></div>
               <p class="card__notes">Warm · earthy · golden</p>
-              <p>The warm flavours of real Mediterranean shawarma. Rub it on chicken, lamb or cauliflower before roasting.</p>
-              <p class="card__ing"><b>Ingredients:</b> cumin, turmeric, coriander, paprika, black pepper, salt</p>
-              <div class="card__foot"><span>56 g · <b>$6</b></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY4MTQ3NA==" class="card__add" target="_blank" rel="noopener">Buy</a></div>
+              <p>The flavour of real Mediterranean shawarma, golden from turmeric and warm with cumin and coriander. Rub it on chicken thighs, lamb or a whole cauliflower before roasting.</p>
+              <ul class="pairs" aria-label="Great on"><li>Chicken</li><li>Lamb</li><li>Cauliflower</li><li>Rice</li></ul>
+              <details class="card__ing"><summary>Ingredients</summary><p>Cumin, turmeric, coriander, paprika, black pepper, salt.</p></details>
+              <div class="card__foot"><span class="price">$6 <small>56 g pouch</small></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY4MTQ3NA==" class="btn btn--small" target="_blank" rel="noopener">Buy now</a></div>
             </div>
           </article>
 
-          <article class="card" data-tags="grill">
-            <div class="card__photo"><img src="images/mediterranean-bbq-800.jpg" srcset="images/mediterranean-bbq-800.jpg 800w, images/mediterranean-bbq.jpg 1400w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1000px) 46vw, 360px" alt="Mediterranean BBQ Spice Blend pouch from Mia's Spices" width="1400" height="1750" loading="lazy"></div>
+          <article class="card" id="blend-bbq" data-tags="grill" style="--tone:#C9653A; --tone-soft:#F2D2BD">
+            <div class="card__photo"><img src="images/pouch-mediterranean-bbq-560.webp" srcset="images/pouch-mediterranean-bbq-560.webp 560w, images/pouch-mediterranean-bbq-1000.webp 1000w" sizes="(max-width: 600px) 62vw, 260px" alt="Mediterranean BBQ Spice Blend pouch, with red-brown rub showing through the window" width="560" height="876" loading="lazy"></div>
             <div class="card__body">
-              <h3>Mediterranean BBQ</h3>
-              <p class="card__notes">Smoky · sweet · a little heat</p>
-              <p>Our yummy BBQ rub. Smoked paprika and a touch of brown sugar for ribs, wings, burgers and grilled veg.</p>
-              <p class="card__ing"><b>Ingredients:</b> black pepper, paprika, smoked paprika, garlic powder, onion powder, coriander, brown sugar, cayenne pepper, salt</p>
-              <div class="card__foot"><span>56 g · <b>$6</b></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY3NzUyMg==" class="card__add" target="_blank" rel="noopener">Buy</a></div>
+              <div class="card__title"><h3>Mediterranean BBQ</h3><span class="heat" title="Heat: medium"><i class="on"></i><i class="on"></i><i></i>Medium</span></div>
+              <p class="card__notes">Smoky · sweet · a little kick</p>
+              <p>Smoked paprika, garlic and onion with a touch of brown sugar for caramelised, sticky edges, and a pinch of cayenne for warmth. Made for the grill.</p>
+              <ul class="pairs" aria-label="Great on"><li>Ribs</li><li>Wings</li><li>Burgers</li><li>Grilled veg</li></ul>
+              <details class="card__ing"><summary>Ingredients</summary><p>Black pepper, paprika, smoked paprika, garlic powder, onion powder, coriander, brown sugar, cayenne pepper, salt.</p></details>
+              <div class="card__foot"><span class="price">$6 <small>56 g pouch</small></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY3NzUyMg==" class="btn btn--small" target="_blank" rel="noopener">Buy now</a></div>
             </div>
           </article>
 
-          <article class="card" data-tags="grill">
-            <div class="card__photo"><img src="images/red-gold-800.jpg" srcset="images/red-gold-800.jpg 800w, images/red-gold.jpg 1400w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1000px) 46vw, 360px" alt="Red Gold Blend pouch from Mia's Spices, marked mild" width="1400" height="1750" loading="lazy"></div>
+          <article class="card" id="blend-red-gold" data-tags="grill" style="--tone:#C8452F; --tone-soft:#F3CDBF">
+            <div class="card__photo"><img src="images/pouch-red-gold-560.webp" srcset="images/pouch-red-gold-560.webp 560w, images/pouch-red-gold-1000.webp 1000w" sizes="(max-width: 600px) 62vw, 260px" alt="Red Gold Blend pouch, labelled mild, with deep red spice in the window" width="560" height="753" loading="lazy"></div>
             <div class="card__body">
-              <h3>Red Gold Blend <span class="tag">Mild</span></h3>
-              <p class="card__notes">Mild · rich · super flavourful</p>
-              <p>A mild, everyday all-rounder. Great on roast potatoes, eggs, chicken, fish and stews.</p>
-              <p class="card__ing"><b>Ingredients:</b> paprika, cumin, spicy paprika, oregano, garlic powder, salt</p>
-              <div class="card__foot"><span>56 g · <b>$6</b></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY3MDAxMg==" class="card__add" target="_blank" rel="noopener">Buy</a></div>
+              <div class="card__title"><h3>Red Gold</h3><span class="heat" title="Heat: mild"><i class="on"></i><i></i><i></i>Mild</span></div>
+              <p class="card__notes">Rich · colourful · everyday</p>
+              <p>Our everyday all-rounder: sweet and spicy paprika with cumin, oregano and garlic. Mild enough for the whole family and full of flavour.</p>
+              <ul class="pairs" aria-label="Great on"><li>Roast potatoes</li><li>Eggs</li><li>Fish</li><li>Stews</li></ul>
+              <details class="card__ing"><summary>Ingredients</summary><p>Paprika, cumin, spicy paprika, oregano, garlic powder, salt.</p></details>
+              <div class="card__foot"><span class="price">$6 <small>56 g pouch</small></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY3MDAxMg==" class="btn btn--small" target="_blank" rel="noopener">Buy now</a></div>
             </div>
           </article>
 
-          <article class="card" data-tags="topping">
-            <div class="card__photo"><img src="images/dukkah-800.jpg" srcset="images/dukkah-800.jpg 800w, images/dukkah.jpg 968w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1000px) 46vw, 360px" alt="Dukkah pouch from Mia's Spices, labelled contains nuts" width="968" height="1210" loading="lazy"></div>
+          <article class="card" id="blend-dukkah" data-tags="topping" style="--tone:#B9925A; --tone-soft:#EFE0C6">
+            <div class="card__photo"><img src="images/pouch-dukkah-560.webp" srcset="images/pouch-dukkah-560.webp 560w, images/pouch-dukkah-1000.webp 852w" sizes="(max-width: 600px) 62vw, 260px" alt="Dukkah pouch, labelled contains nuts, with crunchy nuts and seeds in the window" width="560" height="901" loading="lazy"></div>
             <div class="card__body">
-              <h3>Dukkah <span class="tag tag--warn">Contains nuts</span></h3>
+              <div class="card__title"><h3>Dukkah</h3><span class="heat heat--none" title="No heat"><i></i><i></i><i></i>No heat</span></div>
               <p class="card__notes">Nutty · crunchy · aromatic</p>
-              <p>A nutty, aromatic topping blend. Goes great on avocado toast, salads, or with bread and olive oil for dipping.</p>
-              <p class="card__ing"><b>Ingredients:</b> peanuts, cashews, coriander seeds, cumin seeds, sesame seeds, salt</p>
-              <div class="card__foot"><span>56 g · <b>$6</b></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY5OTUzNw==" class="card__add" target="_blank" rel="noopener">Buy</a></div>
+              <p>A crunchy mix of peanuts, cashews and seeds with coriander and cumin. Dip bread in olive oil, then in dukkah, or sprinkle it over anything that needs a little crunch.</p>
+              <ul class="pairs" aria-label="Great on"><li>Bread &amp; olive oil</li><li>Avocado toast</li><li>Salads</li></ul>
+              <p class="allergy"><b>Contains nuts:</b> peanuts and cashews.</p>
+              <details class="card__ing"><summary>Ingredients</summary><p>Peanuts, cashews, coriander seeds, cumin seeds, sesame seeds, salt.</p></details>
+              <div class="card__foot"><span class="price">$6 <small>56 g pouch</small></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY5OTUzNw==" class="btn btn--small" target="_blank" rel="noopener">Buy now</a></div>
             </div>
           </article>
 
-          <article class="card" data-tags="herb">
-            <div class="card__photo"><img src="images/italian-seasoning-800.jpg" srcset="images/italian-seasoning-800.jpg 800w, images/italian-seasoning.jpg 1400w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1000px) 46vw, 360px" alt="Italian Seasoning pouch from Mia's Spices" width="1400" height="1750" loading="lazy"></div>
+          <article class="card" id="blend-italian" data-tags="herb" style="--tone:#6F8F45; --tone-soft:#DCE6C8">
+            <div class="card__photo"><img src="images/pouch-italian-seasoning-560.webp" srcset="images/pouch-italian-seasoning-560.webp 560w, images/pouch-italian-seasoning-1000.webp 1000w" sizes="(max-width: 600px) 62vw, 260px" alt="Italian Seasoning pouch, with green dried herbs in the window" width="560" height="896" loading="lazy"></div>
             <div class="card__body">
-              <h3>Italian Seasoning</h3>
+              <div class="card__title"><h3>Italian Seasoning</h3><span class="heat" title="Heat: mild"><i class="on"></i><i></i><i></i>Mild</span></div>
               <p class="card__notes">Herby · fragrant · a hint of chili</p>
-              <p>All the good herbs mixed together. For pasta sauce, pizza, garlic bread, roast veg and dressings.</p>
-              <p class="card__ing"><b>Ingredients:</b> basil, oregano, parsley, red pepper flakes, garlic powder, rosemary, thyme, salt</p>
-              <div class="card__foot"><span>56 g · <b>$6</b></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY4OTMyNw==" class="card__add" target="_blank" rel="noopener">Buy</a></div>
+              <p>Basil, oregano, parsley, rosemary and thyme with garlic and a few red pepper flakes. All the good herbs in one pouch.</p>
+              <ul class="pairs" aria-label="Great on"><li>Pasta sauce</li><li>Pizza</li><li>Garlic bread</li><li>Dressings</li></ul>
+              <details class="card__ing"><summary>Ingredients</summary><p>Basil, oregano, parsley, red pepper flakes, garlic powder, rosemary, thyme, salt.</p></details>
+              <div class="card__foot"><span class="price">$6 <small>56 g pouch</small></span><a href="https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MTU4NTY4OTMyNw==" class="btn btn--small" target="_blank" rel="noopener">Buy now</a></div>
             </div>
           </article>
 
@@ -159,10 +178,42 @@
             <div class="card__body">
               <p class="eyebrow">Can't choose?</p>
               <h3>Try a few.</h3>
-              <p>Every blend is $6. Pick up two or three and find your favourite.</p>
+              <p>Every blend is $6. Pick up two or three, cook your way through them and find your favourite.</p>
               <a href="https://www.whatnot.com/user/mias_spices" class="btn btn--light" target="_blank" rel="noopener">Shop all blends</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAIRING -->
+    <section class="section section--tint" id="pairing">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">What are you cooking tonight?</p>
+          <h2>Pick the dish, <em>we'll pick the blend</em></h2>
+        </div>
+        <div class="pairing">
+          <a class="pair" href="#blend-shawarma" style="--tone:#E7B94F">
+            <span class="pair__dish">Chicken, lamb &amp; roast veg</span>
+            <span class="pair__blend">Shawarma</span>
+          </a>
+          <a class="pair" href="#blend-bbq" style="--tone:#C9653A">
+            <span class="pair__dish">Ribs, wings &amp; burgers</span>
+            <span class="pair__blend">Mediterranean BBQ</span>
+          </a>
+          <a class="pair" href="#blend-red-gold" style="--tone:#C8452F">
+            <span class="pair__dish">Potatoes, eggs &amp; fish</span>
+            <span class="pair__blend">Red Gold</span>
+          </a>
+          <a class="pair" href="#blend-dukkah" style="--tone:#B9925A">
+            <span class="pair__dish">Bread, salads &amp; toast</span>
+            <span class="pair__blend">Dukkah</span>
+          </a>
+          <a class="pair" href="#blend-italian" style="--tone:#6F8F45">
+            <span class="pair__dish">Pasta, pizza &amp; garlic bread</span>
+            <span class="pair__blend">Italian Seasoning</span>
+          </a>
         </div>
       </div>
     </section>
@@ -184,55 +235,57 @@
     </section>
 
     <!-- KITCHEN -->
-    <section class="section section--tint" id="kitchen">
+    <section class="section" id="kitchen">
       <div class="wrap">
         <div class="section__head">
           <p class="eyebrow">In the kitchen</p>
-          <h2>Easy ways to use them</h2>
+          <h2>Easy ways to <em>use them</em></h2>
         </div>
         <div class="recipes">
-          <article class="recipe">
+          <article class="recipe" style="--tone:#B9925A">
             <span class="recipe__time">5 min</span>
             <h3>Dukkah avocado toast</h3>
             <p>Mash avocado on toasted sourdough, add a squeeze of lemon and a generous sprinkle of Dukkah.</p>
+            <a class="recipe__blend" href="#blend-dukkah">Dukkah</a>
           </article>
-          <article class="recipe">
+          <article class="recipe" style="--tone:#E7B94F">
             <span class="recipe__time">30 min</span>
             <h3>Sheet-pan shawarma chicken</h3>
             <p>Toss chicken thighs and sliced onion with olive oil and 2 tbsp Shawarma blend. Roast at 220&nbsp;°C until crisp. Serve in pita.</p>
+            <a class="recipe__blend" href="#blend-shawarma">Shawarma</a>
           </article>
-          <article class="recipe">
+          <article class="recipe" style="--tone:#C8452F">
             <span class="recipe__time">40 min</span>
             <h3>Red Gold potatoes</h3>
             <p>Cut potatoes into wedges, toss with oil and 1 tbsp Red Gold Blend, and roast at 200&nbsp;°C until golden.</p>
+            <a class="recipe__blend" href="#blend-red-gold">Red Gold</a>
           </article>
-          <article class="recipe">
+          <article class="recipe" style="--tone:#C9653A">
             <span class="recipe__time">On the grill</span>
             <h3>Mediterranean BBQ wings</h3>
             <p>Rub wings with oil and Mediterranean BBQ blend, rest 30 minutes, then grill or air-fry until sticky and charred.</p>
+            <a class="recipe__blend" href="#blend-bbq">Mediterranean BBQ</a>
           </article>
         </div>
       </div>
     </section>
 
     <!-- SHOP -->
-    <section class="section contact" id="shop">
-      <div class="wrap contact__inner">
-        <div>
-          <p class="eyebrow">Where to buy</p>
-          <h2>Find us on Whatnot</h2>
-          <p>All five blends are available in Mia's Whatnot shop, where you can buy now or catch a live show.</p>
-          <ul class="stats">
-            <li><b>5.0★</b><span>seller rating</span></li>
-            <li><b>120+</b><span>orders sold</span></li>
-            <li><b>$6</b><span>per blend</span></li>
-          </ul>
-        </div>
-        <div class="soon">
-          <span class="soon__badge">Shop now</span>
-          <h3>mias_spices on Whatnot</h3>
-          <p>Browse every blend, buy instantly, or follow the shop to hear about the next live show.</p>
-          <a class="btn btn--light" href="https://www.whatnot.com/user/mias_spices" target="_blank" rel="noopener">Visit the shop</a>
+    <section class="shop" id="shop">
+      <div class="wrap">
+        <div class="shop__panel">
+          <div class="shop__copy">
+            <p class="eyebrow">Where to buy</p>
+            <h2>Find us on Whatnot</h2>
+            <p>All five blends are in Mia's Whatnot shop. Buy any time, or follow the shop to catch the next live show.</p>
+            <ul class="stats">
+              <li><b>5.0★</b><span>seller rating</span></li>
+              <li><b>120+</b><span>orders sold</span></li>
+              <li><b>$6</b><span>per blend</span></li>
+            </ul>
+            <a class="btn btn--light" href="https://www.whatnot.com/user/mias_spices" target="_blank" rel="noopener">Visit the shop</a>
+          </div>
+          <img class="shop__img" src="images/og-blends.jpg" alt="All five Mia's Spices blends lined up: Italian Seasoning, Mediterranean BBQ, Shawarma, Red Gold and Dukkah" width="1200" height="630" loading="lazy">
         </div>
       </div>
     </section>

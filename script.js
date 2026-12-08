@@ -32,8 +32,15 @@ chips.forEach(chip => chip.addEventListener('click', () => {
   });
 }));
 
+// Links to a blend card (from "What to cook" and recipes) show all blends first,
+// so the card is never hidden by a filter
+document.querySelectorAll('a[href^="#blend-"]').forEach(a => a.addEventListener('click', () => {
+  const all = document.querySelector('.chip[data-filter="all"]');
+  if (all && !all.classList.contains('is-active')) all.click();
+}));
+
 // Fade sections in as they scroll into view
-const revealTargets = document.querySelectorAll('.section__head, .card, .promise, .recipe, .story__art, .story__copy, .contact__inner > *');
+const revealTargets = document.querySelectorAll('.section__head, .card, .promise, .pair, .recipe, .story__art, .story__copy, .shop__panel');
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => {
